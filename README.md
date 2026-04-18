@@ -53,5 +53,5 @@ Right now I'm building projects that demonstrate:
 
 ## Connect
 
-- **GitHub:** https://github.com/YOUR-USERNAME
+- **GitHub:** https://github.com/cryptobloc-dev
 - **Portfolio Website:** coming soon
